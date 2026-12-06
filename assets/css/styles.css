@@ -318,3 +318,6 @@ footer {
   .wrap { padding-top: 40px; }
   .card { min-height: 260px; padding: 36px; }
 }
+
+/* Layout stability: reserve the first screen so content drawn by JavaScript does not push the footer up and down (CLS). */
+main{min-height:100vh;min-height:100svh}
