@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Disney Quote Generator</title>
+  <meta name="description" content="A kid-friendly random quote generator with short, verified lines from Disney and Pixar films.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232a1570'/%3E%3Cpath d='M32 8l5.5 16.9H56L41.2 35.3 46.8 52 32 41.6 17.2 52l5.6-16.7L8 24.9h18.5z' fill='%23ffd56a'/%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="stars"></div>
+    <div class="stars-2"></div>
+    <div class="sparkle-layer" id="sparkles"></div>
+  </div>
+  <div class="wrap">
+    <header>
+      <p class="kicker">For kids</p>
+      <h1>Disney Quote Generator</h1>
+      <p class="lede">Tap the big button for a short, uplifting line from a Disney or Pixar film.</p>
+    </header>
+    <main>
+      <div class="filters" role="group" aria-label="Filter by theme" id="filters"></div>
+      <article class="card" id="card">
+        <p class="theme-pill" id="theme-pill">Loading</p>
+        <blockquote id="quote">Getting a quote ready…</blockquote>
+        <p class="attr" id="attr"></p>
+      </article>
+      <button class="btn-primary" id="new" type="button">New Quote</button>
+      <div class="actions">
+        <button id="speak" type="button">Read aloud</button>
+        <button id="fav" type="button" aria-pressed="false">Save favorite</button>
+        <button id="copy" type="button">Copy</button>
+        <button id="share" type="button">Share</button>
+      </div>
+      <section class="favorites" id="favorites-wrap" hidden>
+        <h2>Favorites on this device</h2>
+        <ul id="favorites"></ul>
+      </section>
+    </main>
+    <footer>
+      <p>Unofficial fan project, not affiliated with The Walt Disney Company.</p>
+      <p>Every line is a short quote copied from an official Disney News page or another cited source. See the README for the list.</p>
+    </footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
