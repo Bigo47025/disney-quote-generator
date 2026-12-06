@@ -65,18 +65,14 @@ disney-quote-generator/
 │   ├── screenshots/  # screenshots used in this README
 │   │   └── home.png  # Screenshot used in this README
 │   ├── hero.png  # README hero image
-│   ├── home.png
 │   └── social-preview.png  # 1280×640 link preview image
 ├── tests/  # Data checks, headless Chrome tests, and the screenshot script
 │   ├── browser.test.js
 │   ├── data.test.js
 │   └── shots.js
-├── app.js
 ├── index.html  # the page (GitHub Pages serves it from the repo root)
 ├── LICENSE  # MIT
-├── quotes.json
-├── README.md
-└── styles.css
+└── README.md
 ```
 
 ## Credits and sources
@@ -101,4 +97,4 @@ Scary or mature lines were left out on purpose.
 
 Released under the [MIT License](LICENSE).
 
-MIT. See [LICENSE](LICENSE).
+See [LICENSE](LICENSE).
