@@ -204,7 +204,7 @@
     }
   });
 
-  fetch("quotes.json")
+  fetch("data/quotes.json")
     .then((r) => {
       if (!r.ok) throw new Error("quotes " + r.status);
       return r.json();

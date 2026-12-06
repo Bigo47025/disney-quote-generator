@@ -1,21 +1,25 @@
 <div align="center">
 
-![Disney Quote Generator on a phone, showing a Ratatouille quote](docs/home.png)
-
-[![Live](https://img.shields.io/badge/Live_app-GitHub_Pages-ffd56a?style=flat-square&labelColor=2a1570)](https://bigo47025.github.io/disney-quote-generator/)
-[![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square&labelColor=2a1570)](LICENSE)
-
-</div>
+<a href="https://bigo47025.github.io/disney-quote-generator/"><img src="docs/hero.png" alt="Disney Quote Generator screenshot" width="100%"></a>
 
 # Disney Quote Generator
 
-A kid-friendly random quote generator with 100 short, uplifting lines from Disney and Pixar films. Big buttons, theme filters, favorites, optional read-aloud, and copy or share. Built for phones and tablets, ages about 6–12.
+**Tap the big button for a short, uplifting line from a Disney or Pixar film.**
 
-**[Open the live app](https://bigo47025.github.io/disney-quote-generator/)**
+<a href="https://bigo47025.github.io/disney-quote-generator/"><img alt="Live demo" src="https://img.shields.io/badge/Live_demo-open-ec4899?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+<img alt="Web Speech" src="https://img.shields.io/badge/Web_Speech-8A2BE2?style=for-the-badge">
+<a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-3fb950?style=for-the-badge"></a>
+
+### [Open the live app →](https://bigo47025.github.io/disney-quote-generator/)
+
+</div>
+
+A kid-friendly random quote generator with 100 short, uplifting lines from Disney and Pixar films. Big buttons, theme filters, favorites, optional read-aloud, and copy or share. Built for phones and tablets, ages about 6–12.
 
 Unofficial fan project, not affiliated with The Walt Disney Company.
 
-## What you can do
+## Features
 
 - Tap **New Quote** for another line, with a short sparkle animation
 - Filter by theme: courage, friendship, family, dreams, or funny
@@ -23,9 +27,63 @@ Unofficial fan project, not affiliated with The Walt Disney Company.
 - Hear a quote read aloud with the Web Speech API
 - Copy a quote, or share it if the browser supports it
 
-## Quote sources
+## Privacy
 
-Every line is copied from a cited page, not paraphrased. Most come from official [Disney News](https://news.disney.com/quotes) quote lists. A few character names were confirmed with a second source when the official page named only the film. The list, source links, and those notes live in [`quotes.json`](quotes.json).
+Favorites stay in this browser. There is no account and no server.
+
+## Tech
+
+- JavaScript
+- Web Speech API
+- No build step, no framework, no server: static files on GitHub Pages
+
+## Run locally
+
+```sh
+git clone https://github.com/Bigo47025/disney-quote-generator.git
+cd disney-quote-generator
+```
+
+No build step and no packages.
+
+```bash
+python3 -m http.server 8000     # then open http://localhost:8000
+```
+
+## Project structure
+
+```text
+disney-quote-generator/
+├── assets/
+│   ├── css/  # styles
+│   │   └── styles.css  # The page
+│   └── js/  # app code
+│       └── app.js  # The page
+├── data/  # data files the app reads
+│   └── quotes.json  # The verified quote list and source links
+├── docs/
+│   ├── screenshots/  # screenshots used in this README
+│   │   └── home.png  # Screenshot used in this README
+│   ├── hero.png  # README hero image
+│   ├── home.png
+│   └── social-preview.png  # 1280×640 link preview image
+├── tests/  # Data checks, headless Chrome tests, and the screenshot script
+│   ├── browser.test.js
+│   ├── data.test.js
+│   └── shots.js
+├── app.js
+├── index.html  # the page (GitHub Pages serves it from the repo root)
+├── LICENSE  # MIT
+├── quotes.json
+├── README.md
+└── styles.css
+```
+
+## Credits and sources
+
+### Quote sources
+
+Every line is copied from a cited page, not paraphrased. Most come from official [Disney News](https://news.disney.com/quotes) quote lists. A few character names were confirmed with a second source when the official page named only the film. The list, source links, and those notes live in [`data/quotes.json`](data/quotes.json).
 
 Main sources:
 
@@ -39,29 +97,8 @@ Main sources:
 
 Scary or mature lines were left out on purpose.
 
-## Privacy
-
-Favorites stay in this browser. There is no account and no server.
-
-## Run it yourself
-
-No build step and no packages.
-
-```bash
-git clone https://github.com/Bigo47025/disney-quote-generator
-cd disney-quote-generator
-python3 -m http.server 8000     # then open http://localhost:8000
-```
-
-## Files
-
-| File | What it is |
-| --- | --- |
-| `index.html`, `styles.css`, `app.js` | The page |
-| `quotes.json` | The verified quote list and source links |
-| `docs/home.png` | Screenshot used in this README |
-| `tests/` | Data checks, headless Chrome tests, and the screenshot script |
-
 ## License
+
+Released under the [MIT License](LICENSE).
 
 MIT. See [LICENSE](LICENSE).
